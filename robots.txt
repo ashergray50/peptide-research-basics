@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashergray50.github.io/peptide-research-basics/sitemap.xml
+
